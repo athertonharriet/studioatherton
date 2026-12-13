@@ -60,7 +60,7 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 .hero-art{animation:wipe 1.4s cubic-bezier(.65,0,.15,1) .3s both}
 .hero-art{margin:0;background:var(--pink);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-family:var(--display);font-style:italic;font-size:24px}
 .hero-art img{width:100%;height:100%;object-fit:cover;display:block}
-@media (max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}.hero-art{aspect-ratio:4/3}}
+@media (max-width:820px){.hero{padding:40px 0 56px}.hero h1{margin:12px 0 18px}.hero .grid{grid-template-columns:minmax(0,1fr);gap:32px}.hero-art{max-width:340px}}
 </style>
 <main id="top">
 <section class="hero">
@@ -71,7 +71,7 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 <p class="tag">Familiar places. Unexpected colours.</p>
 <p class="byline">Original oil paintings by Harriet Atherton</p>
 </div>
-<figure class="hero-art" aria-label="Featured painting, image to be added"><span>Featured painting, image to come</span></figure>
+<figure class="hero-art" style="aspect-ratio:5/6;padding:0"><img src="img/bradda-head.jpg" alt="Bradda Head, an oil painting of a pink path running through pink and orange fields towards a headland with a small tower, under a pale blue sky." width="1200" height="1453"></figure>
 </div>
 </section>
 
@@ -85,7 +85,7 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 .about .lead{font-family:var(--display);font-size:28px;line-height:1.25}
 .portrait{margin:28px 0 0;width:min(100%,240px);aspect-ratio:4/5;background:var(--pink);display:flex;align-items:center;justify-content:center;text-align:center;padding:0;overflow:hidden;font-family:var(--display);font-style:italic;font-size:22px}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
-@media (max-width:820px){.about .grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:820px){body{font-size:16px}.about .text{font-size:16px}.about .grid{grid-template-columns:minmax(0,1fr);gap:32px}}
 </style>
 <section class="about" id="about">
 <div class="wrap grid">
@@ -103,13 +103,13 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 </section>
 
 <style>
-.coll{padding:64px 0 80px;background:var(--ivory);color:var(--burg)}
+.coll{padding:64px 0 48px;background:var(--ivory);color:var(--burg)}
 .coll .eyebrow{margin-bottom:18px}
 .coll blockquote{margin:0;font-family:var(--display);font-size:clamp(30px,4.4vw,60px);line-height:1.1;max-width:17em;text-wrap:balance;letter-spacing:-.015em}
 .coll blockquote i{background:var(--pink);color:var(--burg);padding:0 .12em}
 .coll .more{margin-top:24px;max-width:40em;font-size:19px}
 .coll .wrap>*{width:min(66.667vw,100%);max-width:none}
-@media (max-width:820px){.coll .wrap>*{width:100%}}
+@media (max-width:820px){.coll .wrap>*{width:100%}.coll .more{font-size:16px}}
 </style>
 <section class="coll" id="collection">
 <div class="wrap">
@@ -126,8 +126,8 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:2px solid var(--burg)}
 .track::-webkit-scrollbar{display:none}
 .track:focus-visible{outline:3px solid var(--tang);outline-offset:4px}
-.work{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;align-items:center;padding:48px 0}
-.ctrl{display:flex;align-items:center;justify-content:center;gap:12px;padding:28px 0 8px;border-top:1px solid var(--burg)}
+.work{flex:0 0 100%;min-width:0;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center;padding:16px 0 4px}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 0 8px;border-top:1px solid var(--burg)}
 .nums{display:flex;gap:4px;margin:0 8px}
 .ctrl .nums button{width:46px;height:46px;border:0;background:transparent;font-family:var(--display);font-size:22px;color:var(--mute);letter-spacing:.04em}
 .ctrl .nums button[aria-current="true"]{background:var(--burg);color:var(--ivory)}
@@ -151,38 +151,38 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 .work dt{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;padding-top:5px}
 .work dd{margin:0}
 .ph{background:var(--char);padding:0 5px}
-@media (max-width:820px){.work{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media (max-width:820px){.track{align-items:flex-start;overflow-y:hidden;transition:height .35s ease}.work{grid-template-columns:minmax(0,1fr);gap:30px;align-content:start;align-items:start}.ctrl{gap:4px}.nums{margin:0}.ctrl .nums button:not(.near){display:none}.ctrl .nums button{width:44px}}
 </style>
 <section class="works" id="works">
 <div class="wrap">
 <div class="track" id="track" tabindex="0" role="region" aria-label="Paintings carousel">
 
 <article class="work">
-<figure class="frame c0" aria-label="Painting 1, image to be added">Painting one, image to come</figure>
+<figure class="frame tall" style="aspect-ratio:5/6"><img src="img/bradda-head.jpg" alt="Oil painting of a pink path running through pink and orange fields towards a headland with a small tower, under a pale blue sky." width="1200" height="1453"></figure>
 <div><h3>Bradda Head</h3>
 <dl><dt>Size</dt><dd>50 × 60 cm</dd><dt>Medium</dt><dd>Oil on canvas panel</dd></dl></div>
 </article>
 
 <article class="work">
-<figure class="frame c1" aria-label="Painting 2, image to be added">Painting two, image to come</figure>
+<figure class="frame tall" style="aspect-ratio:5/6"><img src="img/fleshwick-path.jpg" alt="Oil painting of a green path running between blue and pink hedgerows to a red gate, with a lone red tree and lilac hills under a bright blue sky." width="1200" height="1440"></figure>
 <div><h3>Fleshwick Path</h3>
 <dl><dt>Size</dt><dd>50 × 60 cm</dd><dt>Medium</dt><dd>Oil on canvas panel</dd></dl></div>
 </article>
 
 <article class="work">
-<figure class="frame c2" aria-label="Painting 3, image to be added">Painting three, image to come</figure>
+<figure class="frame" style="aspect-ratio:1011/798"><img src="img/scenes-in-the-garden.jpg" alt="Oil painting of a sunlit garden with a round white table and chairs, a pink house with a red roof beyond a leafy hedge, and potted tulips by a cream house with blue windows." width="1011" height="798"></figure>
 <div><h3>Scenes in the Garden</h3>
 <dl><dt>Size</dt><dd>100 × 80 cm</dd><dt>Medium</dt><dd>Oil on canvas</dd></dl></div>
 </article>
 
 <article class="work">
-<figure class="frame c0" aria-label="Painting 4, image to be added">Painting four, image to come</figure>
+<figure class="frame tall" style="aspect-ratio:5/6"><img src="img/timmy-in-port-st-mary.jpg" alt="Oil painting of a purple road beside a pink field and a flowery green hedge, with a small black and white dog walking towards a village of white houses with blue roofs." width="1200" height="1468"></figure>
 <div><h3>Timmy in Port St Mary</h3>
 <dl><dt>Size</dt><dd>50 × 60 cm</dd><dt>Medium</dt><dd>Oil on canvas panel</dd></dl></div>
 </article>
 
 <article class="work">
-<figure class="frame c1" aria-label="Painting 5, image to be added">Painting five, image to come</figure>
+<figure class="frame tall" style="aspect-ratio:5/6"><img src="img/terry-in-cregneash.jpg" alt="Oil painting of a small cream dog seen from behind, looking over a purple stone wall and red fence at a green field and a hillside of colourful patchwork fields." width="1200" height="1452"></figure>
 <div><h3>Terry in Cregneash</h3>
 <dl><dt>Size</dt><dd>50 × 60 cm</dd><dt>Medium</dt><dd>Oil on canvas panel</dd></dl></div>
 </article>
@@ -194,7 +194,7 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--tang);text-dec
 </article>
 
 <article class="work">
-<figure class="frame c0" aria-label="Painting 7, image to be added">Painting seven, image to come</figure>
+<figure class="frame tall"><img src="img/view-of-port-erin.jpg" alt="Oil painting looking over blue and pink rooftops and tall pink foxgloves to a bay, with pale yellow houses and green and pink hills beyond." width="1189" height="1600"></figure>
 <div><h3>The View of Port Erin from Bradda Head</h3>
 <dl><dt>Size</dt><dd>30 × 40 cm</dd><dt>Medium</dt><dd>Oil on canvas panel</dd></dl></div>
 </article>
@@ -237,12 +237,15 @@ var slides=t.children.length;
 var nb=[];for(var k=0;k<slides;k++){(function(k){var b=document.createElement('button');b.type='button';b.textContent=String(k+1).padStart(2,'0');b.setAttribute('aria-label','Painting '+(k+1));b.addEventListener('click',function(){go(k)});nums.appendChild(b);nb.push(b)})(k)}
 function idx(){return Math.round(t.scrollLeft/t.clientWidth)}
 function go(i){i=Math.max(0,Math.min(slides-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}
-function upd(){var i=idx();p.disabled=i===0;n.disabled=i===slides-1;nb.forEach(function(b,j){if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
+function fit(i){if(window.matchMedia&&window.matchMedia('(max-width:820px)').matches&&t.children[i]){t.style.height=t.children[i].offsetHeight+'px'}else{t.style.height=''}}
+function upd(){var i=idx();fit(i);p.disabled=i===0;n.disabled=i===slides-1;nb.forEach(function(b,j){b.classList.toggle('near',Math.abs(j-i)<=1);if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')})}
 p.addEventListener('click',function(){go(idx()-1)});
 n.addEventListener('click',function(){go(idx()+1)});
 t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}else if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}});
 t.addEventListener('scroll',upd,{passive:true});
 window.addEventListener('resize',upd);
+window.addEventListener('load',upd);
+Array.prototype.forEach.call(t.querySelectorAll('img'),function(im){im.addEventListener('load',upd)});
 upd();
 })();
 </script>
